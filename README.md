@@ -14,6 +14,7 @@ complex data into meaningful insights.
 
 - Fordham University
   - M.S. in Data Science and Quantitative Economics
+  - GPA: 3.67/4.00
 - Florida State University
   - B.S. in Economics
   - Minor in Mathematics
